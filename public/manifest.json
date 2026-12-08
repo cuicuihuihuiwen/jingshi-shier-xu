@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "京时·十二序",
   "short_name": "京时",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "《京时·十二序》离线看板：循十二时序，赴京城之约。2752×688 自适应舞台。",
   "minimum_chrome_version": "110",
   "action": {
