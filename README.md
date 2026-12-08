@@ -6,9 +6,9 @@
 
 ## 直接下载
 
-现成的扩展包在 [Releases · v1.0.0](https://github.com/cuicuihuihuiwen/jingshi-shier-xu/releases/tag/v1.0.0):
+现成的扩展包在 [Releases · v1.1.0](https://github.com/cuicuihuihuiwen/jingshi-shier-xu/releases/tag/v1.1.0):
 
-- [jingshi-shier-xu-extension-v1.0.0.zip](https://github.com/cuicuihuihuiwen/jingshi-shier-xu/releases/download/v1.0.0/jingshi-shier-xu-extension-v1.0.0.zip) · 5.2 MB · sha256 `b80c92c47889b25578b0d3b89740aa7dcee91e8ae87f01a9bebe13fcdb700ac8`
+- [jingshi-shier-xu-extension-v1.1.0.zip](https://github.com/cuicuihuihuiwen/jingshi-shier-xu/releases/download/v1.1.0/jingshi-shier-xu-extension-v1.1.0.zip) · 9.0 MB · sha256 `0a3218e961d3b5af19a3da4b0594639333ab0e78fd5903897f9a0ec6552232b3`
 
 解压后在 `chrome://extensions` 里「加载已解压的扩展程序」选中解压目录即可。
 ## 快速开始
