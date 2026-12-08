@@ -4,6 +4,13 @@
 
 本仓库在原始 React 应用基础上做了**离线化改造**，可直接打包成 **Chrome / Edge 扩展**，在 **2752×688（4:1）** 的屏幕上全屏运行，全程不访问网络。
 
+## 直接下载
+
+现成的扩展包在 [Releases · v1.0.0](https://github.com/cuicuihuihuiwen/jingshi-shier-xu/releases/tag/v1.0.0):
+
+- [jingshi-shier-xu-extension-v1.0.0.zip](https://github.com/cuicuihuihuiwen/jingshi-shier-xu/releases/download/v1.0.0/jingshi-shier-xu-extension-v1.0.0.zip) · 5.2 MB · sha256 `b80c92c47889b25578b0d3b89740aa7dcee91e8ae87f01a9bebe13fcdb700ac8`
+
+解压后在 `chrome://extensions` 里「加载已解压的扩展程序」选中解压目录即可。
 ## 快速开始
 
 ```bash
