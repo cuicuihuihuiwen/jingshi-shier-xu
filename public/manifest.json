@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "京时·十二序",
+  "short_name": "京时",
+  "version": "1.0.0",
+  "description": "《京时·十二序》离线看板：循十二时序，赴京城之约。2752×688 自适应舞台。",
+  "minimum_chrome_version": "110",
+  "action": {
+    "default_title": "打开《京时·十二序》",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "offline_enabled": true
+}

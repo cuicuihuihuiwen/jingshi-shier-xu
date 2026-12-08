@@ -1,0 +1,9 @@
+node_modules/
+out/
+dist/
+shots/
+tools/__pycache__/
+*.local
+.DS_Store
+.env
+.env.*
